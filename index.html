@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ทะเบียนครุภัณฑ์โสตทัศนูปกรณ์ | คณะวิศวกรรมศาสตร์ มหาวิทยาลัยมหาสารคาม</title>
+<meta name="description" content="ข้อมูลสาธารณะ อุปกรณ์โสตทัศนูปกรณ์ในห้องเรียนและห้องประชุม คณะวิศวกรรมศาสตร์ มหาวิทยาลัยมหาสารคาม">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+/* ใช้ธีมที่ผู้ชมเลือกไว้ก่อนวาดหน้า เพื่อไม่ให้หน้าจอกะพริบ */
+var t = 'light'; try { var s = localStorage.getItem('dwms-theme'); if (s === 'light' || s === 'dark' || s === 'auto') t = s; } catch (e) {}
+if (t !== 'auto') document.documentElement.setAttribute('data-theme', t);
+</script>
+<style>
+/* ========== โทนสีจากโลโก้ EN-MSU ========== */
+:root{
+  --gold:#F9BD00;  --gold-deep:#D99F00; --gold-soft:#FDE9A6;
+  --maroon:#481B14; --graphite:#676767;
+  --bg:#ECECEA; --surface:#FFFFFF; --surface-2:#F5F5F3; --sunk:#E3E3E0;
+  --ink:#2A2627; --ink-soft:#6A6566; --line:#D9D7D4;
+  --accent-ink:#481B14;          /* ตัวเลขสำคัญ */
+  --on-gold:#3A1610;
+  --dot:rgba(103,103,103,.30);
+  --shadow:0 1px 0 rgba(72,27,20,.06), 0 8px 24px -12px rgba(72,27,20,.18);
+  --type-1:#F9BD00; --type-2:#676767; --type-3:#481B14; --type-4:#B7791F; --type-5:#9A9A9A;
+  --radius-l:18px; --radius-m:12px; --radius-s:8px;
+  --f-display:"Bai Jamjuree","IBM Plex Sans Thai","Sarabun",Tahoma,sans-serif;
+  --f-body:"IBM Plex Sans Thai","Bai Jamjuree","Sarabun",Tahoma,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1A1819; --surface:#242122; --surface-2:#2D2A2B; --sunk:#151314;
+    --ink:#EFEBE8; --ink-soft:#ABA4A1; --line:#3B3637;
+    --accent-ink:#FFD95C; --gold-soft:#4A3A0B;
+    --dot:rgba(255,255,255,.10);
+    --shadow:0 1px 0 rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.7);
+    --type-2:#A7A7A7; --type-3:#E08A6E; --type-5:#6E6E6E;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1A1819; --surface:#242122; --surface-2:#2D2A2B; --sunk:#151314;
+  --ink:#EFEBE8; --ink-soft:#ABA4A1; --line:#3B3637;
+  --accent-ink:#FFD95C; --gold-soft:#4A3A0B;
+  --dot:rgba(255,255,255,.10);
+  --shadow:0 1px 0 rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.7);
+  --type-2:#A7A7A7; --type-3:#E08A6E; --type-5:#6E6E6E;
+  color-scheme:dark;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{
+  margin:0;min-height:100%;background:var(--bg);color:var(--ink);
+  font:400 15px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;
+  transition:background-color .35s ease,color .35s ease;
+}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.num{font-family:var(--f-display);font-variant-numeric:tabular-nums}
+
+/* ========== ส่วนหัว: ลายจุดฮาล์ฟโทนแบบในโลโก้ ========== */
+.masthead{
+  position:relative;overflow:hidden;
+  background:var(--surface);border-bottom:1px solid var(--line);
+}
+.masthead::before{
+  content:"";position:absolute;inset:0 auto 0 0;width:min(560px,70%);
+  background-image:radial-gradient(var(--dot) 1.6px,transparent 1.8px);
+  background-size:9px 9px;
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.6) 40%,transparent 100%);
+          mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.6) 40%,transparent 100%);
+  pointer-events:none;
+}
+.masthead::after{ /* ริบบิ้นทองเฉียงแบบตัว N/M ในโลโก้ */
+  content:"";position:absolute;right:-40px;top:0;bottom:0;width:220px;
+  background:linear-gradient(115deg,transparent 0 38%,var(--gold) 38% 52%,transparent 52% 60%,var(--graphite) 60% 66%,transparent 66%);
+  opacity:.9;pointer-events:none;
+}
+.masthead-inner{
+  position:relative;z-index:1;display:flex;align-items:center;gap:24px;flex-wrap:wrap;
+  padding:16px clamp(16px,3vw,40px);padding-right:clamp(16px,12vw,200px);
+}
+.logo-plate{
+  background:#fff;border-radius:12px;padding:6px 10px;display:flex;align-items:center;
+  box-shadow:0 0 0 1px rgba(0,0,0,.06);flex:none;
+}
+.logo-plate img{height:58px;width:auto;display:block}
+.titles{flex:1 1 320px;min-width:0}
+.titles h1{
+  margin:0;font:700 clamp(20px,2.2vw,30px)/1.2 var(--f-display);letter-spacing:-.01em;color:var(--ink);
+}
+.titles p{margin:2px 0 0;color:var(--ink-soft);font-size:14px}
+.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.status{
+  display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-soft);
+  padding:6px 12px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);
+}
+.status .pulse{width:8px;height:8px;border-radius:50%;background:#2E9E5B;box-shadow:0 0 0 0 rgba(46,158,91,.6);animation:pulse 2.4s infinite}
+.status.is-demo .pulse{background:var(--gold-deep);animation:none}
+.status.is-error .pulse{background:#C2412D;animation:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,158,91,.55)}70%{box-shadow:0 0 0 8px rgba(46,158,91,0)}100%{box-shadow:0 0 0 0 rgba(46,158,91,0)}}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;border-radius:10px;
+  border:1px solid var(--line);background:var(--surface);cursor:pointer;font-size:14px;
+}
+.icon-btn:hover{border-color:var(--gold-deep)}
+.icon-btn svg{width:18px;height:18px}
+.icon-btn .lbl{display:none}
+@media (min-width:1100px){.icon-btn .lbl{display:inline}}
+
+@media (max-width:720px){.masthead::after{display:none}.masthead-inner{padding-right:16px}.logo-plate img{height:46px}}
+
+/* ========== เนื้อหา ========== */
+main{padding:20px clamp(16px,3vw,40px) 40px;display:grid;gap:20px;max-width:2200px;margin:0 auto}
+
+/* KPI */
+.kpis{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.kpi{
+  position:relative;text-align:left;cursor:pointer;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);
+  padding:14px 16px 14px 20px;box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .2s ease,border-color .2s ease;
+}
+.kpi::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:0 4px 4px 0;background:var(--maroon)}
+:root[data-theme="dark"] .kpi::before{background:var(--gold)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .kpi::before{background:var(--gold)}}
+.kpi:hover{transform:translateY(-2px);border-color:var(--gold-deep)}
+.kpi .k-label{font-size:14px;color:var(--ink-soft)}
+.kpi .k-value{font:700 clamp(30px,3vw,44px)/1.1 var(--f-display);color:var(--accent-ink);margin-top:4px}
+.kpi .k-sub{font-size:12.5px;color:var(--ink-soft);margin-top:2px}
+.kpi.is-hero{grid-column:span 2;background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+.kpi.is-hero::before{display:none}
+.kpi.is-hero .k-label,.kpi.is-hero .k-sub{color:var(--on-gold);opacity:.85}
+.kpi.is-hero .k-value{color:var(--maroon);font-size:clamp(44px,4.6vw,68px)}
+.kpi.is-hero::after{
+  content:"";position:absolute;right:-30px;top:-20px;width:180px;height:180px;
+  background-image:radial-gradient(rgba(72,27,20,.22) 1.6px,transparent 1.8px);background-size:9px 9px;
+  -webkit-mask-image:radial-gradient(circle at 70% 30%,#000,transparent 70%);mask-image:radial-gradient(circle at 70% 30%,#000,transparent 70%);
+}
+@media (max-width:560px){.kpi.is-hero{grid-column:span 1}}
+
+/* แผงข้อมูล */
+.panels{display:grid;gap:20px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+@media (max-width:1000px){.panels{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-l);padding:18px 20px;box-shadow:var(--shadow);min-width:0}
+.panel-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
+.panel-head h2{margin:0;font:600 19px/1.3 var(--f-display)}
+.panel-head .hint{font-size:13px;color:var(--ink-soft)}
+.link-btn{background:none;border:0;padding:4px 6px;cursor:pointer;color:var(--ink-soft);font-size:13.5px;text-decoration:underline;text-underline-offset:3px}
+.link-btn:hover{color:var(--ink)}
+
+/* แถบอุปกรณ์แบบริบบิ้นเฉียง */
+.equip-bars{display:grid;gap:4px;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));column-gap:28px}
+.ebar{
+  display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:center;gap:10px;
+  padding:7px 8px;border-radius:10px;background:none;border:0;cursor:pointer;text-align:left;width:100%;
+}
+.ebar:hover{background:var(--surface-2)}
+.ebar .ic{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:var(--surface-2);color:var(--ink-soft)}
+.ebar:hover .ic{background:var(--gold);color:var(--on-gold)}
+.ebar .ic svg{width:19px;height:19px}
+.ebar .nm{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ebar .track{grid-column:2/3;height:9px;background:var(--sunk);margin-top:3px;clip-path:polygon(0 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.ebar .fill{display:block;height:100%;background:linear-gradient(90deg,var(--gold-deep),var(--gold));clip-path:polygon(0 0,100% 0,calc(100% - 6px) 100%,0 100%);width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.ebar .qty{grid-row:1/3;grid-column:3;font:700 22px/1 var(--f-display);color:var(--accent-ink);min-width:3ch;text-align:right}
+.ebar .body{display:flex;flex-direction:column;min-width:0;grid-column:2}
+.ebar .meta{font-size:12px;color:var(--ink-soft)}
+
+/* อาคาร */
+.bld-list{display:grid;gap:12px}
+.bld{display:block;width:100%;text-align:left;background:none;border:0;padding:8px;border-radius:10px;cursor:pointer}
+.bld:hover{background:var(--surface-2)}
+.bld-top{display:flex;justify-content:space-between;gap:10px;font-size:14.5px}
+.bld-top b{font-weight:600}
+.bld-top span{color:var(--ink-soft);font-size:13px;white-space:nowrap}
+.stack{display:flex;height:12px;border-radius:3px;overflow:hidden;margin-top:6px;background:var(--sunk)}
+.stack i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--ink-soft);margin-top:14px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:2px;display:inline-block}
+
+/* แถบเครื่องมือห้อง */
+.rooms-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.rooms-head h2{margin:0;font:600 22px/1.3 var(--f-display)}
+.rooms-head h2 small{font:500 14px var(--f-body);color:var(--ink-soft);margin-left:8px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.search{position:relative}
+.search input{
+  height:40px;width:min(300px,80vw);padding:0 12px 0 38px;border-radius:10px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);font:inherit;
+}
+.search input:focus{outline:none;border-color:var(--gold-deep);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 35%,transparent)}
+.search svg{position:absolute;left:11px;top:11px;width:18px;height:18px;color:var(--ink-soft)}
+select{
+  height:40px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  padding:0 10px;font:inherit;cursor:pointer;
+}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{height:34px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-size:14px}
+.chip[aria-pressed="true"]{background:var(--maroon);border-color:var(--maroon);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}}
+
+/* การ์ดห้อง */
+.room-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr))}
+.room{
+  position:relative;display:flex;flex-direction:column;text-align:left;cursor:pointer;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);
+  padding:14px 16px 12px;box-shadow:var(--shadow);min-height:220px;
+  transition:border-color .2s ease,transform .2s ease;
+}
+.room:hover{border-color:var(--gold-deep);transform:translateY(-2px)}
+.room .stripe{position:absolute;left:16px;right:16px;top:0;height:4px;border-radius:0 0 4px 4px}
+.room-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.room h3{margin:4px 0 0;font:700 21px/1.25 var(--f-display);word-break:break-word}
+.badge{font-size:12px;padding:3px 9px;border-radius:999px;white-space:nowrap;border:1px solid var(--line);color:var(--ink-soft);margin-top:6px}
+.room .where{font-size:13px;color:var(--ink-soft);margin-top:2px;display:flex;gap:10px;flex-wrap:wrap}
+.room ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:5px;flex:1;align-content:start}
+.room li{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:center;font-size:14px}
+.room li svg{width:17px;height:17px;color:var(--ink-soft)}
+.room li .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.room li b{font:600 15px var(--f-display);color:var(--accent-ink)}
+.room .none{color:var(--ink-soft);font-size:13.5px;margin-top:10px;flex:1}
+.room-foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:9px;border-top:1px dashed var(--line);font-size:13px;color:var(--ink-soft)}
+.room-foot .more{color:var(--ink);font-weight:500}
+.room:hover .room-foot .more{color:var(--gold-deep)}
+.empty{padding:40px;text-align:center;color:var(--ink-soft);background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius-m)}
+
+/* สถานะโหลด / ข้อผิดพลาด */
+.notice{background:var(--surface);border:1px solid var(--line);border-left:5px solid #C2412D;border-radius:var(--radius-m);padding:20px 24px;box-shadow:var(--shadow)}
+.notice h2{margin:0 0 6px;font:600 20px var(--f-display)}
+.notice ol{margin:8px 0 14px;padding-left:22px}
+.notice .actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-weight:500}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+.skeleton{border-radius:var(--radius-m);background:linear-gradient(90deg,var(--surface) 0,var(--surface-2) 50%,var(--surface) 100%);background-size:200% 100%;animation:sk 1.4s infinite;border:1px solid var(--line)}
+@keyframes sk{to{background-position:-200% 0}}
+
+/* ========== ป๊อปอัปเกือบเต็มจอ ========== */
+dialog.sheet{
+  width:min(96vw,1600px);height:min(92vh,1100px);max-width:none;max-height:none;
+  padding:0;border:0;border-radius:20px;background:var(--surface);color:var(--ink);
+  box-shadow:0 30px 80px -20px rgba(0,0,0,.5);overflow:hidden;
+}
+dialog.sheet[open]{display:flex;flex-direction:column;animation:pop .28s cubic-bezier(.2,.8,.2,1)}
+dialog.sheet::backdrop{background:rgba(26,20,20,.55);backdrop-filter:blur(4px)}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+.sheet-head{
+  position:relative;display:flex;align-items:flex-start;gap:16px;padding:18px 24px 16px;
+  border-bottom:1px solid var(--line);background:var(--surface-2);overflow:hidden;
+}
+.sheet-head::before{
+  content:"";position:absolute;right:0;top:0;bottom:0;width:340px;
+  background-image:radial-gradient(var(--dot) 1.6px,transparent 1.8px);background-size:9px 9px;
+  -webkit-mask-image:linear-gradient(270deg,#000,transparent);mask-image:linear-gradient(270deg,#000,transparent);pointer-events:none;
+}
+.sheet-head .grow{flex:1;min-width:0;position:relative}
+.sheet-head h2{margin:0;font:700 clamp(22px,2.4vw,32px)/1.2 var(--f-display);word-break:break-word}
+.sheet-head .sub{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.tag.gold{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+.sheet-body{flex:1;overflow:auto;padding:20px 24px 28px;overscroll-behavior:contain}
+.sheet-body h3{font:600 17px var(--f-display);margin:22px 0 10px}
+.sheet-body h3:first-child{margin-top:0}
+.tiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface-2);display:flex;gap:12px;align-items:center}
+.tile .ic{width:40px;height:40px;border-radius:10px;background:var(--gold);color:var(--on-gold);display:grid;place-items:center;flex:none}
+.tile .ic svg{width:22px;height:22px}
+.tile b{display:block;font:700 26px/1 var(--f-display);color:var(--accent-ink)}
+.tile span{font-size:13.5px;color:var(--ink-soft);display:block;margin-top:3px;word-break:break-word}
+.facts{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.fact{border-bottom:1px solid var(--line);padding:6px 0}
+.fact dt{font-size:12.5px;color:var(--ink-soft)}
+.fact dd{margin:0;font-size:15px;word-break:break-word}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px;max-width:100%}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;white-space:nowrap}
+td.wrap{white-space:normal;min-width:200px}
+th{position:sticky;top:0;background:var(--surface-2);font-weight:600;z-index:1;cursor:pointer;user-select:none}
+th.n,td.n{text-align:right;font-family:var(--f-display);font-variant-numeric:tabular-nums}
+td.zero{color:var(--line)}
+tbody tr:hover td{background:color-mix(in srgb,var(--gold) 10%,transparent)}
+tr.clickable{cursor:pointer}
+.sticky-col{position:sticky;left:0;background:var(--surface);z-index:2}
+th.sticky-col{z-index:3;background:var(--surface-2)}
+tfoot td{font-weight:700;background:var(--surface-2);position:sticky;bottom:0}
+.sheet-tools{display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+
+footer.site-foot{margin-top:8px;padding:18px clamp(16px,3vw,40px) 28px;color:var(--ink-soft);font-size:13.5px;text-align:center;border-top:1px solid var(--line);background:var(--surface)}
+.site-foot p{margin:0}
+.site-foot .sync{font-size:12.5px;margin-bottom:8px}
+.site-foot .credit{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0;color:var(--ink)}
+.site-foot .credit span{padding:0 12px;border-left:1px solid var(--line)}
+.site-foot .credit span:first-child{border-left:0}
+.site-foot a{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.site-foot a:hover{color:var(--gold-deep)}
+a.icon-btn{text-decoration:none;color:var(--ink)}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+
+/* ========== ส่วนเพิ่มสำหรับทะเบียนครุภัณฑ์ ========== */
+.asset{
+  display:inline-block;font:500 12.5px/1.5 var(--f-display);font-variant-numeric:tabular-nums;
+  padding:1px 8px;border-radius:6px;background:var(--surface-2);border:1px solid var(--line);
+  color:var(--ink);white-space:nowrap;letter-spacing:.01em;
+}
+.asset.has{border-color:color-mix(in srgb,var(--gold) 60%,var(--line));background:color-mix(in srgb,var(--gold) 14%,var(--surface))}
+.asset-list{display:flex;flex-wrap:wrap;gap:4px}
+.muted{color:var(--ink-soft)}
+.kpi .k-value.is-text{font-size:clamp(22px,2vw,30px);line-height:1.25}
+.room li{grid-template-columns:22px minmax(0,1fr) auto}
+.room li .v{font-size:12.5px;color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px;text-align:right}
+.room li .v .asset{font-size:12px}
+.room .updated{font-size:12.5px;color:var(--ink-soft);margin-top:2px}
+.ebar .qty small{font:500 13px var(--f-body);color:var(--ink-soft);margin-left:3px}
+.erp td.idx{color:var(--ink-soft);width:44px}
+.erp td.item{font-weight:600}
+.erp td.item .ic-inline{display:inline-flex;vertical-align:-4px;margin-right:8px;color:var(--ink-soft)}
+.erp td.item .ic-inline svg{width:18px;height:18px}
+.missing{display:flex;flex-wrap:wrap;gap:6px}
+.missing span{font-size:13px;padding:3px 10px;border-radius:999px;border:1px dashed var(--line);color:var(--ink-soft)}
+.kv{display:grid;grid-template-columns:minmax(160px,280px) 1fr;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.kv div{padding:8px 12px;border-bottom:1px solid var(--line);word-break:break-word;white-space:pre-line}
+.kv div:nth-child(odd){background:var(--surface-2);color:var(--ink-soft);font-size:13.5px}
+.kv div:nth-last-child(-n+2){border-bottom:0}
+td.cell-yes{color:var(--ink)}
+td.cell-no{color:var(--ink-soft);opacity:.5;text-align:center}
+.btn.sm{height:36px;padding:0 12px;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.btn.sm svg{width:16px;height:16px}
+details.more{margin-top:14px}
+.units{display:inline-block;font:700 12px/1.4 var(--f-display);padding:0 6px;border-radius:5px;background:var(--gold);color:var(--on-gold);margin-right:2px}
+.room li{grid-template-columns:22px minmax(64px,max-content) minmax(84px,1fr)}
+.room li .v{max-width:none;min-width:0}
+.room-foot .more{white-space:nowrap;margin-left:10px}
+details.more summary{cursor:pointer;color:var(--ink-soft);font-size:14px}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="logo-plate">
+      <img src="logo.png" alt="EN-MSU คณะวิศวกรรมศาสตร์ มหาวิทยาลัยมหาสารคาม"
+           onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://eng.msu.ac.th/dwms/logo.png'}">
+    </div>
+    <div class="titles">
+      <h1>ทะเบียนครุภัณฑ์โสตทัศนูปกรณ์</h1>
+      <p>ห้องเรียนและห้องประชุม คณะวิศวกรรมศาสตร์ มหาวิทยาลัยมหาสารคาม</p>
+    </div>
+    <div class="tools">
+      <a class="icon-btn home-btn" href="https://eng.msu.ac.th/dwms/" title="กลับหน้าหลัก">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span class="lbl">หน้าหลัก</span>
+      </a>
+      <div class="status" id="status" role="status" aria-live="polite"><span class="pulse"></span><span id="statusText">กำลังโหลดข้อมูล</span></div>
+      <button class="icon-btn" id="btnRefresh" title="โหลดข้อมูลใหม่">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="lbl">โหลดใหม่</span>
+      </button>
+      <button class="icon-btn" id="btnTheme" title="สลับธีม">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></svg><span class="lbl" id="themeLabel">ธีมอัตโนมัติ</span>
+      </button>
+      <button class="icon-btn" id="btnFull" title="แสดงเต็มหน้าจอ">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span class="lbl">เต็มจอ</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="app">
+  <section class="kpis" aria-label="สรุปภาพรวม">
+    <div class="skeleton" style="height:110px;grid-column:span 2"></div>
+    <div class="skeleton" style="height:110px"></div><div class="skeleton" style="height:110px"></div>
+    <div class="skeleton" style="height:110px"></div>
+  </section>
+  <div class="skeleton" style="height:320px"></div>
+</main>
+
+<footer class="site-foot">
+  <p class="sync" id="foot">ข้อมูลจาก Google Sheets ของคณะวิศวกรรมศาสตร์ มหาวิทยาลัยมหาสารคาม</p>
+  <p class="credit">
+    <span>© 2569 คณะวิศวกรรมศาสตร์ มหาวิทยาลัยมหาสารคาม</span>
+    <span>พัฒนาโดย นายปัญญา จีระฉัตร</span>
+    <span>นักวิชาการโสตทัศนศึกษา</span>
+    <span><a href="mailto:panya.j@msu.ac.th">panya.j@msu.ac.th</a></span>
+  </p>
+</footer>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
+  <div class="sheet-head">
+    <button class="icon-btn" id="sheetBack" title="ย้อนกลับ" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <div class="grow"><h2 id="sheetTitle"></h2><div class="sub" id="sheetSub"></div></div>
+    <button class="icon-btn" id="sheetClose" title="ปิด (Esc)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="lbl">ปิด</span>
+    </button>
+  </div>
+  <div class="sheet-body" id="sheetBody"></div>
+</dialog>
+
+<script>
+/* =====================================================================
+   ตั้งค่า: แก้ได้ที่นี่ที่เดียว
+   ===================================================================== */
+const CONFIG = {
+  sheetId: '1Q4JtU7FgeE_NZ0KrlBE_jhYwsaBHs0mxrQ6xrFo8690',
+  gid: '2021471772',
+  refreshMinutes: 5,
+  /* ระบบอ่านหัวคอลัมน์แล้วจัดบทบาทให้เอง ถ้าจัดผิด ใส่ชื่อหัวคอลัมน์ตรง ๆ ได้ */
+  columns: {
+    room: null,       // ชื่อห้อง
+    building: null,   // อาคาร
+    type: null,       // ประเภทห้อง (ถ้าไม่มีคอลัมน์นี้ จะไม่แสดงการแบ่งประเภท)
+    floor: null,      // ชั้น
+    updated: null,    // วันที่บันทึก/ปรับปรุงข้อมูลล่าสุด
+  },
+  /* คอลัมน์ที่เป็นข้อมูลประกอบของห้อง ไม่ใช่ครุภัณฑ์ (ระบบเดาจากคำว่า ขนาด ยี่ห้อ รุ่น ฯลฯ อยู่แล้ว) */
+  infoColumns: [],
+  /* คอลัมน์ที่เป็นรายละเอียดของครุภัณฑ์อื่น ไม่นับเป็นครุภัณฑ์แยก
+     รูปแบบ: 'ชื่อคอลัมน์รายละเอียด': 'ชื่อคอลัมน์ครุภัณฑ์หลัก' */
+  subColumns: {
+    'แหล่งกำเนิดแสง': 'Projector',
+  },
+  /* คอลัมน์ที่ไม่ต้องแสดงเลย */
+  ignoreColumns: [],
+};
+
+/* ===================================================================== */
+const $ = (s, el = document) => el.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => Number(n || 0).toLocaleString('th-TH');
+const thSort = (a, b) => String(a).localeCompare(String(b), 'th', {numeric: true, sensitivity: 'base'});
+const norm = s => String(s ?? '').replace(/[ \t]+/g, ' ').trim();
+const lc = s => String(s).toLowerCase();
+
+const state = { data: null, source: 'live', filter: { q: '', building: 'all', type: 'all', item: 'all', sort: 'name' }, stack: [] };
+
+/* ---------- ไอคอน ---------- */
+const ICONS = {
+  projector: '<rect x="2" y="8" width="20" height="9" rx="2"/><circle cx="16" cy="12.5" r="2.5"/><path d="M6 12h4M5 17v2M19 17v2"/>',
+  screen:    '<path d="M3 4h18M5 4v11h14V4M12 15v5M9 20h6"/>',
+  tv:        '<rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>',
+  mic:       '<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/>',
+  speaker:   '<rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="14" r="4"/><circle cx="12" cy="6" r="1.2"/>',
+  computer:  '<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M2 20h20"/>',
+  camera:    '<path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/>',
+  amp:       '<rect x="2" y="7" width="20" height="10" rx="2"/><circle cx="7" cy="12" r="2"/><path d="M12 10v4M15 10v4M18 10v4"/>',
+  switcher:  '<rect x="2" y="7" width="20" height="10" rx="2"/><path d="M6 12h.01M10 12h.01M14 12h.01M18 12h.01"/>',
+  pointer:   '<path d="M5 19 19 5M15 5h4v4"/>',
+  board:     '<rect x="3" y="4" width="18" height="12" rx="1"/><path d="M7 20l2-4M17 20l-2-4"/>',
+  air:       '<rect x="2" y="5" width="20" height="8" rx="2"/><path d="M6 17c0 2 2 2 2 4M12 17c0 2 2 2 2 4M18 17c0 2-2 2-2 4"/>',
+  box:       '<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
+};
+function iconKey(name) {
+  const s = lc(name);
+  if (/interactive|smart ?board|จอสัมผัส|ทัชสกรีน|touch/.test(s)) return 'tv';
+  if (/กระดาน|ไวท์บอร์ด|whiteboard|board/.test(s)) return 'board';
+  if (/จอรับภาพ|จอโปรเจ|screen|จอฉาย|จอม้วน/.test(s)) return 'screen';
+  if (/โปรเจ|projector|เครื่องฉาย/.test(s)) return 'projector';
+  if (/ไมค์|ไมโครโฟน|mic/.test(s)) return 'mic';
+  if (/ลำโพง|speaker|ตู้เสียง/.test(s)) return 'speaker';
+  if (/แอมป์|ขยายเสียง|เครื่องขยาย|amp|มิกเซอร์|mixer|ปรับแต่งเสียง/.test(s)) return 'amp';
+  if (/กล้อง|camera|webcam|visualizer|วิชวล/.test(s)) return 'camera';
+  if (/คอม|computer|pc|notebook|โน้ตบุ|โน๊ตบุ|laptop|all.?in.?one/.test(s)) return 'computer';
+  if (/ทีวี|โทรทัศน์|tv|led|lcd|monitor|จอแสดง|จอ/.test(s)) return 'tv';
+  if (/สวิตช์|switch|matrix|hdmi|splitter|ตัวแปลง|ตัวแยก/.test(s)) return 'switcher';
+  if (/pointer|พอยเตอร์|รีโมท|presenter/.test(s)) return 'pointer';
+  if (/แอร์|ปรับอากาศ|air/.test(s)) return 'air';
+  return 'box';
+}
+const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[iconKey(name)]}</svg>`;
+
+/* =====================================================================
+   ดึงข้อมูล: ใช้ CSV ส่งออกของ Google Sheets เป็นหลัก เพราะได้ค่าตามที่เห็นในชีตทุกช่อง
+   (ช่องทาง gviz จะทิ้งค่าในคอลัมน์ที่มีข้อมูลหลายชนิดปนกัน จึงใช้เป็นทางสำรองเท่านั้น)
+   ===================================================================== */
+function parseCSV(text) {
+  const rows = []; let row = [], cur = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { cur += '"'; i++; } else q = false; }
+      else cur += c;
+    } else if (c === '"') q = true;
+    else if (c === ',') { row.push(cur); cur = ''; }
+    else if (c === '\n') { row.push(cur); rows.push(row); row = []; cur = ''; }
+    else if (c !== '\r') cur += c;
+  }
+  if (cur !== '' || row.length) { row.push(cur); rows.push(row); }
+  return rows;
+}
+async function fetchCSV(url) {
+  const res = await fetch(url, { cache: 'no-store', redirect: 'follow' });
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  const text = await res.text();
+  if (/^\s*<(!doctype|html)/i.test(text)) throw new Error('not-public');
+  return parseCSV(text);
+}
+function fetchGvizJSONP() {
+  return new Promise((resolve, reject) => {
+    const cb = '__dwms' + Date.now(), s = document.createElement('script');
+    let done = false;
+    const cleanup = () => { done = true; delete window[cb]; s.remove(); clearTimeout(timer); };
+    const timer = setTimeout(() => { if (!done) { cleanup(); reject(new Error('timeout')); } }, 20000);
+    window[cb] = resp => {
+      cleanup();
+      if (!resp || resp.status === 'error') return reject(new Error('sheet-error'));
+      const t = resp.table;
+      const cell = c => {
+        if (!c || c.v == null) return c && c.f != null ? c.f : '';
+        if (typeof c.v === 'string' && /^Date\(/.test(c.v)) return c.f || c.v;
+        if (typeof c.v === 'number') return String(c.v);   // ไม่ใส่จุลภาค เลขครุภัณฑ์จะไม่เพี้ยน
+        return c.f != null && typeof c.v !== 'boolean' ? String(c.v) : String(c.f ?? c.v);
+      };
+      const head = t.cols.map(c => c.label || '');
+      const body = t.rows.map(r => (r.c || []).map(cell));
+      resolve(head.some(Boolean) ? [head, ...body] : body);
+    };
+    s.onerror = () => { if (!done) { cleanup(); reject(new Error('blocked')); } };
+    s.src = `https://docs.google.com/spreadsheets/d/${CONFIG.sheetId}/gviz/tq?gid=${CONFIG.gid}&headers=1&tqx=responseHandler:${cb}&_=${Date.now()}`;
+    document.head.appendChild(s);
+  });
+}
+async function loadGrid() {
+  const id = CONFIG.sheetId, gid = CONFIG.gid, t = Date.now();
+  const tries = [
+    ['csv', () => fetchCSV(`https://docs.google.com/spreadsheets/d/${id}/export?format=csv&gid=${gid}&_=${t}`)],
+    ['gviz-csv', () => fetchCSV(`https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&gid=${gid}&_=${t}`)],
+    ['gviz', fetchGvizJSONP],
+  ];
+  let last;
+  for (const [name, fn] of tries) {
+    try { const g = await fn(); if (g && g.length) { state.channel = name; return g; } }
+    catch (e) { last = e; }
+  }
+  throw last || new Error('no-data');
+}
+
+/* ---------- แปลงตารางดิบเป็นแถวที่มีหัวคอลัมน์ ---------- */
+function gridToRows(grid) {
+  grid = grid.map(r => r.map(c => String(c ?? '').replace(/\r/g, '').trim()));
+  // หาแถวหัวตาราง: แถวแรกใน 10 แถวแรกที่มีข้อความหลายช่องและไม่ใช่ตัวเลขเป็นส่วนใหญ่
+  let hi = 0, best = -1;
+  grid.slice(0, 10).forEach((r, i) => {
+    const filled = r.filter(Boolean);
+    const texty = filled.filter(v => isNaN(v.replace(/,/g, ''))).length;
+    const score = texty * 2 + filled.length - (filled.length < 3 ? 100 : 0);
+    if (score > best) { best = score; hi = i; }
+  });
+  let headers = grid[hi].map((h, i) => norm(h.replace(/\n/g, ' ')) || `คอลัมน์ ${i + 1}`);
+  const seen = {};
+  headers = headers.map(h => { seen[h] = (seen[h] || 0) + 1; return seen[h] > 1 ? `${h} (${seen[h]})` : h; });
+  const ignore = new Set(CONFIG.ignoreColumns.map(norm));
+  const keep = headers.map((h, i) => (/^คอลัมน์ \d+$/.test(h) && grid.slice(hi + 1).every(r => !r[i])) || ignore.has(h) ? -1 : i).filter(i => i >= 0);
+  const rows = grid.slice(hi + 1)
+    .map(r => Object.fromEntries(keep.map(i => [headers[i], r[i] ?? ''])))
+    .filter(o => Object.values(o).some(Boolean));
+  return { headers: keep.map(i => headers[i]), rows };
+}
+
+/* =====================================================================
+   ทำความเข้าใจคอลัมน์
+   - คอลัมน์ห้อง/อาคาร/ประเภท/ชั้น/วันที่ปรับปรุง = ข้อมูลหลักของห้อง
+   - คอลัมน์ขนาด ยี่ห้อ รุ่น หมายเหตุ ฯลฯ = ข้อมูลประกอบ (ไม่นับเป็นครุภัณฑ์)
+   - คอลัมน์อื่น = รายการครุภัณฑ์ ช่องที่มีค่า = ห้องนั้นมีครุภัณฑ์รายการนี้
+   ระบบไม่บวกค่าในช่องเข้าด้วยกันเด็ดขาด
+   ===================================================================== */
+const RE = {
+  seq: /^(ลำดับ(ที่)?|ที่|no\.?|#|id|seq|index)$/i,
+  timestamp: /ประทับเวลา|timestamp/i,
+  room: /ห้อง|room/i,
+  building: /อาคาร|ตึก|building/i,
+  type: /ประเภทห้อง|room ?type|^ประเภท$|^type$|ลักษณะห้อง|ประเภทการใช้งาน/i,
+  floor: /^ชั้น|^floor/i,
+  updated: /วันที่|ปรับปรุง|อัปเดต|อัพเดท|อัพเดต|update|date|บันทึก/i,
+  info: /ขนาด|size|นิ้ว|inch|ยี่ห้อ|brand|รุ่น|model|หมายเหตุ|note|remark|ความจุ|ที่นั่ง|capacity|seat|สถานะ|status|สภาพ|ผู้บันทึก|ผู้ดูแล|ผู้รับผิดชอบ|เบอร์|โทร|email|อีเมล|ลิงก์|link|url|รูป|photo/i,
+  subOf: /เลข|ครุภัณฑ์|ยี่ห้อ|รุ่น|ขนาด|serial|s\/n|sn|สถานะ|หมายเหตุ|brand|model|size|จำนวน|qty/i,
+  projectorDetail: /แหล่งกำเนิดแสง|แหล่งแสง|หลอดภาพ|หลอดไฟ|ชนิดหลอด|light ?source|lamp/i,
+  assetHead: /เลข.*ครุภัณฑ์|รหัส.*ครุภัณฑ์|asset|serial|s\/n/i,
+};
+const ABSENT = /^(ไม่มี|ไม่|-+|–|—|no|n|x|✗|×|0|none|n\/a|na|ว่าง|null|false)$/i;
+const PRESENT = /^(มี|✓|✔|☑|yes|y|true|ใช่|\/|o|ok)$/i;
+
+function isAssetNo(tok) {
+  const digits = (tok.match(/\d/g) || []).length;
+  return digits >= 5 && tok.length <= 48 && !/\s/.test(tok) && !/^\d{1,2}[\/.\-]\d{1,2}[\/.\-]\d{2,4}$/.test(tok);
+}
+/* จำนวนที่เขียนไว้ในข้อความ เช่น "2 เครื่อง", "x2", "จำนวน 3" */
+const UNIT_WORDS = 'เครื่อง|ตัว|ชุด|ชิ้น|อัน|จอ|ตู้|คู่|ด้าม|แผ่น|units?|pcs?|ea|sets?';
+function explicitQty(line) {
+  const pats = [
+    new RegExp('(\\d{1,3})\\s*(?:' + UNIT_WORDS + ')(?![ก-๙a-z])', 'i'),
+    /จำนวน\s*(\d{1,3})/,
+    /(?:^|[\s(\[])[x×]\s*(\d{1,2})(?!\d)/i,
+    /(?:^|[\s(\[])(\d{1,2})\s*[x×](?=[\s)\]]|$)/i,
+  ];
+  for (const re of pats) { const m = line.match(re); if (m && +m[1] > 0) return +m[1]; }
+  return null;
+}
+/* จำนวนเครื่องในหนึ่งช่อง:
+   1) ตัวเลขล้วน เช่น 2 = 2 เครื่อง
+   2) มีคำบอกจำนวน เช่น "EPSON EB-06 2 เครื่อง" หรือ "x2" = ตามที่เขียน (หลายบรรทัดนำมารวมกัน)
+   3) มีเลขครุภัณฑ์หลายเลข = นับตามจำนวนเลข
+   4) เขียนหลายบรรทัด = บรรทัดละ 1 เครื่อง
+   5) อย่างอื่น เช่น "มี" หรือชื่อรุ่น = 1 เครื่อง */
+function countUnits(s, assets) {
+  const lines = s.split(/\n+/).map(t => t.trim()).filter(Boolean);
+  const E = lines.reduce((a, l) => a + (explicitQty(l) || 0), 0);
+  if (E) return Math.max(E, assets.length);
+  if (assets.length) return assets.length;
+  return Math.max(1, lines.length);
+}
+/* อ่านหนึ่งช่องของคอลัมน์ครุภัณฑ์ */
+function parseItemCell(raw) {
+  const s = String(raw ?? '').trim();
+  if (!s || ABSENT.test(s)) return null;
+  if (PRESENT.test(s)) return { assets: [], qty: null, text: '', units: 1 };
+  const tokens = s.split(/[\n,;|]+|\s{2,}/).map(t => t.trim()).filter(Boolean);
+  const assets = [], rest = [];
+  tokens.forEach(t => {
+    if (isAssetNo(t)) { assets.push(t); return; }
+    // เลขครุภัณฑ์ที่อยู่กลางข้อความ เช่น "EPSON L260F (7430-001-0012/66)"
+    const found = (t.match(/[^\s()\[\]]+/g) || []).filter(isAssetNo);
+    found.forEach(a => assets.push(a));
+    const left = found.reduce((x, a) => x.replace(a, ''), t).replace(/\(\s*\)|\[\s*\]/g, '').replace(/\s{2,}/g, ' ').trim();
+    if (left) rest.push(left);
+  });
+  let qty = null;
+  if (!assets.length && rest.length === 1 && /^\d{1,3}$/.test(rest[0])) { qty = +rest[0]; if (qty === 0) return null; return { assets, qty, text: '', units: qty }; }
+  return { assets, qty, text: rest.join('\n'), units: countUnits(s, assets) };
+}
+
+const TH_MONTHS = ['ม.ค','ก.พ','มี.ค','เม.ย','พ.ค','มิ.ย','ก.ค','ส.ค','ก.ย','ต.ค','พ.ย','ธ.ค'];
+const TH_MONTHS_FULL = ['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
+function parseDate(raw) {
+  const s = String(raw ?? '').trim(); if (!s) return null;
+  let d, m, y, hh = 0, mi = 0, x;
+  const tm = s.match(/(\d{1,2}):(\d{2})/); if (tm) { hh = +tm[1]; mi = +tm[2]; }
+  if ((x = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/))) { y = +x[1]; m = +x[2]; d = +x[3]; }
+  else if ((x = s.match(/(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{2,4})/))) { d = +x[1]; m = +x[2]; y = +x[3]; if (m > 12 && d <= 12) [d, m] = [m, d]; }
+  else {
+    let mIdx = TH_MONTHS_FULL.findIndex(n => s.includes(n));
+    if (mIdx < 0) mIdx = TH_MONTHS.findIndex(n => s.includes(n));
+    x = s.match(/(\d{1,2})\D+?(\d{2,4})\s*$/) || s.match(/(\d{1,2}).*?(\d{4})/);
+    if (mIdx >= 0 && x) { d = +x[1]; m = mIdx + 1; y = +x[2]; } else return null;
+  }
+  if (y < 100) y += y > 40 ? 2500 : 2000;
+  if (y > 2400) y -= 543;
+  const dt = new Date(y, m - 1, d, hh, mi);
+  return isNaN(dt) || m < 1 || m > 12 || d < 1 || d > 31 ? null : dt;
+}
+const showDate = (dt, raw) => dt ? dt.toLocaleDateString('th-TH', { day: 'numeric', month: 'short', year: 'numeric' }) : (raw || '');
+
+function analyze(headers, rows) {
+  const C = CONFIG.columns, used = new Set();
+  const pick = (key, re, extra = () => true) => {
+    if (C[key] && headers.includes(C[key])) { used.add(C[key]); return C[key]; }
+    const h = headers.find(h => !used.has(h) && re.test(h) && extra(h));
+    if (h) used.add(h);
+    return h || null;
+  };
+  const seqCols = headers.filter(h => RE.seq.test(h) || RE.timestamp.test(h));
+  seqCols.forEach(h => used.add(h));
+  const building = pick('building', RE.building);
+  const type = pick('type', RE.type);
+  const floor = pick('floor', RE.floor);
+  const room = pick('room', RE.room, h => !/ประเภท/.test(h)) || pick('room', /./, h => rows.some(r => r[h] && isNaN(r[h])));
+  // วันที่ปรับปรุง: หัวคอลัมน์บอกว่าเป็นวันที่ หรือค่าส่วนใหญ่อ่านเป็นวันที่ได้
+  const dateLike = h => { const v = rows.map(r => r[h]).filter(Boolean); return v.length && v.filter(parseDate).length / v.length >= 0.6; };
+  const updated = pick('updated', RE.updated, dateLike) || pick('updated', RE.updated) || pick('updated', /./, dateLike);
+
+  const infoForced = new Set(CONFIG.infoColumns.map(norm));
+  const rest = headers.filter(h => !used.has(h));
+  const items = [], info = [], subs = {};   // subs[item] = [subheaders]
+  // ครุภัณฑ์หลัก = คอลัมน์ที่ไม่ใช่ข้อมูลประกอบ
+  rest.forEach(h => { if (!infoForced.has(h) && !RE.info.test(h) && !RE.updated.test(h)) items.push(h); });
+  // คอลัมน์ย่อยของครุภัณฑ์ เช่น "เลขครุภัณฑ์โปรเจคเตอร์", "โปรเจคเตอร์ (ยี่ห้อ)"
+  const sortedItems = [...items].sort((a, b) => b.length - a.length);
+  const subCols = new Set();
+  rest.forEach(h => {
+    if (!RE.subOf.test(h)) return;
+    const base = sortedItems.find(it => it !== h && it.length >= 3 && lc(h).includes(lc(it)));
+    if (base) { (subs[base] = subs[base] || []).push(h); subCols.add(h); }
+  });
+  // รายละเอียดที่ผูกกับครุภัณฑ์หลัก เช่น แหล่งกำเนิดแสง เป็นข้อมูลของ Projector
+  const findItem = name => items.find(it => lc(it) === lc(name)) || null;
+  const projector = items.find(it => iconKey(it) === 'projector') || null;
+  items.forEach(h => {
+    if (subCols.has(h)) return;
+    let base = null;
+    const mapped = Object.entries(CONFIG.subColumns || {}).find(([k]) => lc(k) === lc(h));
+    if (mapped) base = findItem(mapped[1]) || (iconKey(mapped[1]) === 'projector' ? projector : null);
+    else if (RE.projectorDetail.test(h)) base = projector;
+    if (base && base !== h) { (subs[base] = subs[base] || []).push(h); subCols.add(h); }
+  });
+  const itemCols = items.filter(h => !subCols.has(h));
+  rest.forEach(h => { if (!itemCols.includes(h) && !subCols.has(h)) info.push(h); });
+  return { room, building, type, floor, updated, itemCols, subs, info, seqCols };
+}
+
+function buildModel(headers, rows) {
+  const map = analyze(headers, rows);
+  const rooms = []; const byKey = new Map(); let prev = null;
+  rows.forEach((r, idx) => {
+    let name = map.room ? norm(r[map.room]) : '';
+    if (!name) return;
+    const bld = map.building ? (norm(r[map.building]) || '') : '';
+    const key = lc(bld + '|' + name);
+    let room = byKey.get(key);
+    if (!room) {
+      room = { key, name, building: bld || 'ไม่ระบุอาคาร', type: map.type ? norm(r[map.type]) || 'ไม่ระบุ' : '',
+               floor: map.floor ? norm(r[map.floor]) : '', updatedRaw: '', updated: null,
+               items: [], info: {}, records: [], order: idx };
+      byKey.set(key, room); rooms.push(room);
+    }
+    room.records.push(r);
+    if (map.updated && r[map.updated]) {
+      const dt = parseDate(r[map.updated]);
+      if (!room.updated || (dt && dt > room.updated)) { room.updated = dt; room.updatedRaw = r[map.updated]; }
+    }
+    map.info.forEach(h => { if (r[h] && !(h in room.info)) room.info[h] = r[h]; });
+    map.itemCols.forEach(h => {
+      const p = parseItemCell(r[h]);
+      const subVals = (map.subs[h] || []).map(sh => [sh, r[sh]]).filter(([, v]) => v && !ABSENT.test(v));
+      if (!p && !subVals.some(([sh]) => RE.assetHead.test(sh) || /จำนวน|qty|quantity/i.test(sh))) return;
+      const rec = p || { assets: [], qty: null, text: '', units: 1 };
+      subVals.forEach(([sh, v]) => {
+        if (RE.assetHead.test(sh)) String(v).split(/[\n,;|]+/).map(t => t.trim()).filter(Boolean).forEach(t => rec.assets.push(t));
+      });
+      rec.subs = subVals.filter(([sh]) => !RE.assetHead.test(sh));
+      const qtySub = subVals.find(([sh, v]) => /จำนวน|qty|quantity/i.test(sh) && /^\s*\d{1,3}/.test(v));
+      rec.assets = [...new Set(rec.assets)];
+      if (qtySub) rec.units = parseInt(qtySub[1], 10) || rec.units;
+      else rec.units = Math.max(rec.units || 1, rec.assets.length);
+      rec.name = h;
+      const existing = room.items.find(it => it.name === h);
+      if (existing) { existing.assets = [...new Set([...existing.assets, ...rec.assets])]; if (rec.text && !existing.text.includes(rec.text)) existing.text = [existing.text, rec.text].filter(Boolean).join(' '); existing.subs.push(...rec.subs); existing.units += rec.units; }
+      else room.items.push(rec);
+    });
+  });
+  rooms.forEach(r => { r.assetCount = r.items.reduce((a, it) => a + it.assets.length, 0); r.units = r.items.reduce((a, it) => a + it.units, 0); });
+
+  const itemStats = map.itemCols.map(name => {
+    const has = rooms.filter(r => r.items.some(it => it.name === name));
+    const its = has.map(r => r.items.find(it => it.name === name));
+    return { name, rooms: has.length, units: its.reduce((a, it) => a + it.units, 0), assets: its.reduce((a, it) => a + it.assets.length, 0) };
+  });
+  const sortedStats = [...itemStats].sort((a, b) => b.units - a.units || b.rooms - a.rooms || thSort(a.name, b.name));
+  const buildings = [...new Set(rooms.map(r => r.building))].sort(thSort);
+  const types = map.type ? [...new Set(rooms.map(r => r.type))].sort(thSort) : [];
+  const latest = rooms.reduce((m, r) => r.updated && (!m || r.updated > m.updated) ? r : m, null);
+  return { map, headers, rows, rooms, itemStats: sortedStats, buildings, types, latest };
+}
+
+/* ---------- ช่วยแสดงค่าครุภัณฑ์ ---------- */
+const unitBadge = it => it.units > 1 ? `<b class="units">×${fmt(it.units)}</b> ` : '';
+const firstLine = t => String(t).split('\n')[0];
+function itemValue(it, max = 2) {
+  if (it.assets.length && !it.text) {
+    const shown = it.assets.slice(0, max).map(a => `<span class="asset has">${esc(a)}</span>`).join(' ');
+    return shown + (it.assets.length > max ? ` <span class="muted">+${it.assets.length - max}</span>` : '');
+  }
+  if (it.text) return esc(firstLine(it.text)) + (it.assets.length ? ` <span class="asset has">${esc(it.assets[0])}</span>` : '');
+  if (it.qty || it.units > 1) return '';
+  return 'มี';
+}
+/* ข้อความสั้นสำหรับการ์ด (ตัดท้ายได้สวย) */
+function cardValue(it) {
+  const light = (it.subs || []).find(([k]) => RE.projectorDetail.test(k) || Object.keys(CONFIG.subColumns || {}).some(c => lc(c) === lc(k)));
+  const extra = light ? ` (${light[1]})` : '';
+  if (it.text) return firstLine(it.text) + extra;
+  if (light) return light[1];
+  if (it.assets.length) return it.assets[0] + (it.assets.length > 1 ? ` +${it.assets.length - 1}` : '');
+  return it.units > 1 ? '' : 'มี';
+}
+const unitsCell = it => `<b class="num">${fmt(it.units)}</b> <span class="muted">เครื่อง</span>`;
+function itemDetail(it) {
+  const parts = [];
+  if (it.text) parts.push(esc(it.text).replace(/\n/g, '<br>'));
+  it.subs.forEach(([k, v]) => parts.push(`<span class="muted">${esc(k)}:</span> ${esc(v)}`));
+  return parts.join('<br>') || '<span class="muted">–</span>';
+}
+const assetsCell = it => it.assets.length ? `<div class="asset-list">${it.assets.map(a => `<span class="asset has">${esc(a)}</span>`).join('')}</div>` : '<span class="muted">ไม่ระบุเลขครุภัณฑ์</span>';
+
+/* ---------- หน้าหลัก ---------- */
+function render() {
+  const d = state.data, m = d.map;
+  const totalItems = d.rooms.reduce((a, r) => a + r.items.length, 0);
+  const totalAssets = d.rooms.reduce((a, r) => a + r.assetCount, 0);
+  const totalUnits = d.rooms.reduce((a, r) => a + r.units, 0);
+  const maxUnits = Math.max(1, ...d.itemStats.map(s => s.units));
+  const emptyRooms = d.rooms.filter(r => !r.items.length).length;
+  const maxRooms = Math.max(1, d.rooms.length);
+
+  $('#app').innerHTML = `
+  <section class="kpis" aria-label="สรุปภาพรวม">
+    <button class="kpi is-hero" data-open="all">
+      <div class="k-label">ห้องทั้งหมด</div>
+      <div class="k-value num" data-count="${d.rooms.length}">0</div>
+      <div class="k-sub">คลิกเพื่อดูตารางครุภัณฑ์ทุกห้อง</div>
+    </button>
+    <button class="kpi" data-open="buildings">
+      <div class="k-label">อาคาร</div>
+      <div class="k-value num">${fmt(d.buildings.length)}</div>
+      <div class="k-sub">${d.buildings.slice(0, 4).map(esc).join(', ')}${d.buildings.length > 4 ? ' และอื่น ๆ' : ''}</div>
+    </button>
+    <button class="kpi" data-open="items">
+      <div class="k-label">จำนวนอุปกรณ์รวม</div>
+      <div class="k-value num">${fmt(totalUnits)}<small style="font-size:16px;margin-left:6px;font-weight:500">เครื่อง</small></div>
+      <div class="k-sub">${fmt(d.itemStats.length)} ประเภท ${fmt(totalItems)} รายการในห้อง</div>
+    </button>
+    <button class="kpi" data-open="register">
+      <div class="k-label">มีเลขครุภัณฑ์กำกับ</div>
+      <div class="k-value num">${fmt(totalAssets)}</div>
+      <div class="k-sub">เลขครุภัณฑ์ที่บันทึกในชีต</div>
+    </button>
+    ${m.updated ? `<button class="kpi" data-open="updated">
+      <div class="k-label">ปรับปรุงข้อมูลล่าสุด</div>
+      <div class="k-value is-text">${esc(d.latest ? showDate(d.latest.updated) : '–')}</div>
+      <div class="k-sub">${d.latest ? 'ห้อง ' + esc(d.latest.name) : 'ยังไม่มีวันที่'}</div>
+    </button>` : ''}
+  </section>
+
+  <section class="panels">
+    <div class="panel">
+      <div class="panel-head"><h2>จำนวนอุปกรณ์แต่ละประเภท</h2><button class="link-btn" data-open="items">ดูทั้งหมด</button></div>
+      ${d.itemStats.length ? `<div class="equip-bars">${d.itemStats.map(s => `
+        <button class="ebar" data-equip="${esc(s.name)}">
+          <span class="ic">${icon(s.name)}</span>
+          <span class="body"><span class="nm">${esc(s.name)}</span>
+            <span class="meta">อยู่ใน ${fmt(s.rooms)} ห้อง${s.assets ? ` มีเลขครุภัณฑ์ ${fmt(s.assets)}` : ''}</span>
+            <span class="track"><span class="fill" data-w="${(s.units / maxUnits * 100).toFixed(1)}"></span></span></span>
+          <span class="qty num">${fmt(s.units)}<small>เครื่อง</small></span>
+        </button>`).join('')}</div>` : `<p class="muted">ไม่พบคอลัมน์รายการครุภัณฑ์ในชีต</p>`}
+    </div>
+    <div class="panel">
+      <div class="panel-head"><h2>ห้องแยกตามอาคาร</h2><span class="hint">คลิกอาคารเพื่อดูรายละเอียด</span></div>
+      <div class="bld-list">${d.buildings.map(b => {
+        const rs = d.rooms.filter(r => r.building === b);
+        const withItems = rs.filter(r => r.items.length).length;
+        return `<button class="bld" data-building="${esc(b)}">
+          <div class="bld-top"><b>${esc(b)}</b><span>${fmt(rs.length)} ห้อง อุปกรณ์ ${fmt(rs.reduce((a, r) => a + r.units, 0))} เครื่อง</span></div>
+          <div class="stack"><i style="width:${rs.length / maxRooms * 100}%;background:var(--gold)" title="${fmt(rs.length)} ห้อง"></i></div>
+        </button>`; }).join('')}</div>
+      ${emptyRooms ? `<div class="legend"><span>มี ${fmt(emptyRooms)} ห้องที่ยังไม่มีข้อมูลครุภัณฑ์</span></div>` : ''}
+    </div>
+  </section>
+
+  <section aria-label="รายการห้อง" style="display:grid;gap:14px">
+    <div class="rooms-head">
+      <h2>ครุภัณฑ์ในแต่ละห้อง <small id="roomCount"></small></h2>
+      <div class="filters">
+        <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input id="q" type="search" placeholder="ค้นหาห้อง ครุภัณฑ์ หรือเลขครุภัณฑ์" aria-label="ค้นหา" value="${esc(state.filter.q)}"></label>
+        <select id="fBuilding" aria-label="เลือกอาคาร"><option value="all">ทุกอาคาร</option>${d.buildings.map(b => `<option value="${esc(b)}" ${state.filter.building === b ? 'selected' : ''}>${esc(b)}</option>`).join('')}</select>
+        <select id="fItem" aria-label="เลือกครุภัณฑ์"><option value="all">ครุภัณฑ์ทุกประเภท</option>${d.itemStats.map(s => `<option value="${esc(s.name)}" ${state.filter.item === s.name ? 'selected' : ''}>มี ${esc(s.name)}</option>`).join('')}</select>
+        <select id="fSort" aria-label="เรียงลำดับ">
+          <option value="name" ${state.filter.sort === 'name' ? 'selected' : ''}>เรียงตามชื่อห้อง</option>
+          <option value="building" ${state.filter.sort === 'building' ? 'selected' : ''}>เรียงตามอาคาร</option>
+          <option value="items" ${state.filter.sort === 'items' ? 'selected' : ''}>อุปกรณ์มากที่สุด</option>
+          ${m.updated ? `<option value="updated" ${state.filter.sort === 'updated' ? 'selected' : ''}>ปรับปรุงล่าสุดก่อน</option>` : ''}
+        </select>
+      </div>
+    </div>
+    ${d.types.length > 1 ? `<div class="chips" role="group" aria-label="ประเภทห้อง">
+      <button class="chip" data-type="all" aria-pressed="${state.filter.type === 'all'}">ทั้งหมด</button>
+      ${d.types.map(t => `<button class="chip" data-type="${esc(t)}" aria-pressed="${state.filter.type === t}">${esc(t)}</button>`).join('')}
+    </div>` : ''}
+    <div class="room-grid" id="roomGrid"></div>
+  </section>`;
+
+  renderRooms();
+  requestAnimationFrame(() => document.querySelectorAll('.fill').forEach(f => f.style.width = f.dataset.w + '%'));
+  countUp($('[data-count]'));
+  $('#q').addEventListener('input', e => { state.filter.q = e.target.value; renderRooms(); });
+  $('#fBuilding').addEventListener('change', e => { state.filter.building = e.target.value; renderRooms(); });
+  $('#fItem').addEventListener('change', e => { state.filter.item = e.target.value; renderRooms(); });
+  $('#fSort').addEventListener('change', e => { state.filter.sort = e.target.value; renderRooms(); });
+  document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
+    state.filter.type = c.dataset.type;
+    document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === c));
+    renderRooms();
+  }));
+}
+
+function countUp(el) {
+  if (!el) return;
+  const target = +el.dataset.count;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = fmt(target); return; }
+  const t0 = performance.now(), dur = 900;
+  const step = t => { const p = Math.min(1, (t - t0) / dur); el.textContent = fmt(Math.round(target * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+
+function roomText(r) {
+  return [r.name, r.building, r.type, r.floor, r.updatedRaw, ...Object.values(r.info),
+    ...r.items.flatMap(it => [it.name, it.text, ...it.assets, ...it.subs.map(s => s[1])])].join(' ').toLowerCase();
+}
+function filteredRooms() {
+  const d = state.data, f = state.filter, q = f.q.trim().toLowerCase();
+  const rs = d.rooms.filter(r =>
+    (f.building === 'all' || r.building === f.building) &&
+    (f.type === 'all' || r.type === f.type) &&
+    (f.item === 'all' || r.items.some(it => it.name === f.item)) &&
+    (!q || roomText(r).includes(q)));
+  const byName = (a, b) => thSort(a.name, b.name);
+  if (f.sort === 'items') rs.sort((a, b) => b.units - a.units || byName(a, b));
+  else if (f.sort === 'building') rs.sort((a, b) => thSort(a.building, b.building) || byName(a, b));
+  else if (f.sort === 'updated') rs.sort((a, b) => (b.updated || 0) - (a.updated || 0) || byName(a, b));
+  else rs.sort(byName);
+  return rs;
+}
+
+function renderRooms() {
+  const rs = filteredRooms(), SHOW = 6;
+  $('#roomCount').textContent = `แสดง ${fmt(rs.length)} จาก ${fmt(state.data.rooms.length)} ห้อง`;
+  $('#roomGrid').innerHTML = rs.length ? rs.map(r => {
+    const rest = r.items.length - SHOW;
+    return `<button class="room" data-room="${esc(r.key)}" aria-label="ดูครุภัณฑ์ในห้อง ${esc(r.name)}">
+      <span class="stripe" style="background:${r.items.length ? 'var(--gold)' : 'var(--line)'}"></span>
+      <div class="room-top"><h3>${esc(r.name)}</h3>${r.type ? `<span class="badge">${esc(r.type)}</span>` : ''}</div>
+      <div class="where"><span>${esc(r.building)}</span>${r.floor ? `<span>ชั้น ${esc(String(r.floor).replace(/^ชั้น\s*/, ''))}</span>` : ''}</div>
+      ${r.items.length ? `<ul>${r.items.slice(0, SHOW).map(it => `<li>${icon(it.name)}<span class="t">${esc(it.name)}</span><span class="v">${unitBadge(it)}${esc(cardValue(it))}</span></li>`).join('')}</ul>`
+                       : `<div class="none">ยังไม่มีข้อมูลครุภัณฑ์</div>`}
+      <div class="room-foot"><span>อุปกรณ์ ${fmt(r.units)} เครื่อง${r.updated || r.updatedRaw ? ' ปรับปรุง ' + esc(showDate(r.updated, r.updatedRaw)) : ''}</span>
+        <span class="more">${rest > 0 ? `ดูอีก ${rest} รายการ` : 'ดูรายละเอียด'}</span></div>
+    </button>`; }).join('') : `<div class="empty">ไม่พบห้องที่ตรงกับเงื่อนไข ลองล้างคำค้นหรือเลือกทุกอาคาร</div>`;
+}
+
+/* ---------- ป๊อปอัป ---------- */
+const sheet = $('#sheet');
+function openSheet(view, push = true) {
+  if (push && sheet.open && state.stack.length) state.stack.push(view); else if (push) state.stack = [view];
+  const { title, sub, body } = VIEWS[view.kind](view.val);
+  $('#sheetTitle').textContent = title;
+  $('#sheetSub').innerHTML = sub || '';
+  $('#sheetBody').innerHTML = body;
+  $('#sheetBody').scrollTop = 0;
+  $('#sheetBack').hidden = state.stack.length < 2;
+  if (!sheet.open) sheet.showModal();
+  bindTables();
+}
+$('#sheetClose').onclick = () => sheet.close();
+$('#sheetBack').onclick = () => { state.stack.pop(); openSheet(state.stack[state.stack.length - 1], false); };
+sheet.addEventListener('click', e => { if (e.target === sheet) sheet.close(); });
+sheet.addEventListener('close', () => { state.stack = []; });
+
+const tags = arr => arr.filter(Boolean).map(([t, cls]) => `<span class="tag ${cls || ''}">${esc(t)}</span>`).join('');
+const tools = (exportName) => `<div class="sheet-tools">
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+  <input type="search" class="tfilter" placeholder="กรองแถวในตาราง" aria-label="กรองแถว"></label>
+  ${exportName ? `<button class="btn sm" data-export="${esc(exportName)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>ดาวน์โหลด CSV</button>` : ''}
+  <span class="muted" style="font-size:13px">คลิกหัวคอลัมน์เพื่อเรียง คลิกแถวเพื่อดูห้อง</span></div>`;
+
+/* ทะเบียนครุภัณฑ์: หนึ่งแถวต่อเลขครุภัณฑ์ (หรือต่อรายการถ้าไม่มีเลข) */
+function registerRows(rooms, itemName) {
+  const out = [];
+  rooms.forEach(r => r.items.filter(it => !itemName || it.name === itemName).forEach(it => {
+    const base = { room: r, item: it };
+    if (it.assets.length) {
+      it.assets.forEach(a => out.push({ ...base, asset: a, qty: 1 }));
+      if (it.units > it.assets.length) out.push({ ...base, asset: '', qty: it.units - it.assets.length });
+    } else out.push({ ...base, asset: '', qty: it.units });
+  }));
+  return out;
+}
+function registerTable(list, opts = {}) {
+  const showUpd = !!state.data.map.updated;
+  return `${tools(opts.export)}<div class="table-wrap" style="max-height:${opts.h || '68vh'}"><table class="sortable erp" data-kind="register">
+    <thead><tr><th class="n">ลำดับ</th><th>ห้อง</th><th>อาคาร</th>${opts.hideItem ? '' : '<th>รายการครุภัณฑ์</th>'}<th class="n">จำนวน</th><th>เลขครุภัณฑ์</th><th>รายละเอียด</th>${showUpd ? '<th>ปรับปรุงล่าสุด</th>' : ''}</tr></thead>
+    <tbody>${list.map((x, i) => `<tr class="clickable" data-room="${esc(x.room.key)}"><td class="n idx">${i + 1}</td><td><b>${esc(x.room.name)}</b></td><td>${esc(x.room.building)}</td>
+      ${opts.hideItem ? '' : `<td class="item"><span class="ic-inline">${icon(x.item.name)}</span>${esc(x.item.name)}</td>`}
+      <td class="n">${fmt(x.qty)}</td>
+      <td>${x.asset ? `<span class="asset has">${esc(x.asset)}</span>` : '<span class="muted">ไม่ระบุ</span>'}</td>
+      <td class="wrap">${itemDetail(x.item)}</td>${showUpd ? `<td>${esc(showDate(x.room.updated, x.room.updatedRaw))}</td>` : ''}</tr>`).join('')}</tbody>
+    <tfoot><tr><td></td><td>รวม</td><td></td>${opts.hideItem ? '' : '<td></td>'}<td class="n">${fmt(list.reduce((a, x) => a + x.qty, 0))}</td><td></td><td></td>${showUpd ? '<td></td>' : ''}</tr></tfoot>
+    </table></div>`;
+}
+
+/* ตารางห้อง × ครุภัณฑ์ แสดงเลขครุภัณฑ์ในช่อง */
+function matrix(rooms) {
+  const d = state.data, items = d.itemStats.map(s => s.name), showUpd = !!d.map.updated;
+  return `${tools('ตารางครุภัณฑ์รายห้อง')}<div class="table-wrap" style="max-height:72vh"><table class="sortable" data-kind="matrix">
+    <thead><tr><th class="sticky-col">ห้อง</th><th>อาคาร</th>${d.types.length ? '<th>ประเภท</th>' : ''}${showUpd ? '<th>ปรับปรุงล่าสุด</th>' : ''}
+      ${items.map(k => `<th title="${esc(k)}">${esc(k)}</th>`).join('')}<th class="n">รวม (เครื่อง)</th></tr></thead>
+    <tbody>${rooms.map(r => `<tr class="clickable" data-room="${esc(r.key)}"><td class="sticky-col"><b>${esc(r.name)}</b></td><td>${esc(r.building)}</td>
+      ${d.types.length ? `<td>${esc(r.type)}</td>` : ''}${showUpd ? `<td>${esc(showDate(r.updated, r.updatedRaw))}</td>` : ''}
+      ${items.map(k => { const it = r.items.find(x => x.name === k); return it ? `<td class="cell-yes"><b class="num">${fmt(it.units)}</b> <span class="muted">${itemValue(it, 1)}</span></td>` : '<td class="cell-no">–</td>'; }).join('')}<td class="n"><b>${fmt(r.units)}</b></td></tr>`).join('')}</tbody>
+    <tfoot><tr><td class="sticky-col">${fmt(rooms.length)} ห้อง</td><td></td>${d.types.length ? '<td></td>' : ''}${showUpd ? '<td></td>' : ''}
+      ${items.map(k => { const its = rooms.map(r => r.items.find(x => x.name === k)).filter(Boolean); return `<td>${fmt(its.reduce((a, it) => a + it.units, 0))} เครื่อง <span class="muted">(${fmt(its.length)} ห้อง)</span></td>`; }).join('')}<td class="n">${fmt(rooms.reduce((a, r) => a + r.units, 0))}</td></tr></tfoot>
+    </table></div>`;
+}
+
+const VIEWS = {
+  room(key) {
+    const d = state.data, r = d.rooms.find(x => x.key === key);
+    const missing = d.itemStats.map(s => s.name).filter(n => !r.items.some(it => it.name === n));
+    const raw = r.records[0];
+    return {
+      title: r.name,
+      sub: tags([[r.building, 'gold'], r.type && [r.type], r.floor && ['ชั้น ' + String(r.floor).replace(/^ชั้น\s*/, '')],
+                 (r.updated || r.updatedRaw) && ['ปรับปรุงล่าสุด ' + showDate(r.updated, r.updatedRaw)],
+                 [`อุปกรณ์ ${fmt(r.units)} เครื่อง ${fmt(r.items.length)} รายการ`], r.assetCount && [`เลขครุภัณฑ์ ${fmt(r.assetCount)}`]]),
+      body: `
+        <h3>ครุภัณฑ์ในห้อง</h3>
+        ${r.items.length ? `<div class="table-wrap"><table class="erp sortable"><thead><tr><th class="n">ลำดับ</th><th>รายการครุภัณฑ์</th><th class="n">จำนวน</th><th>เลขครุภัณฑ์</th><th>รายละเอียด</th></tr></thead>
+          <tbody>${r.items.map((it, i) => `<tr><td class="n idx">${i + 1}</td><td class="item"><span class="ic-inline">${icon(it.name)}</span>${esc(it.name)}</td><td class="n">${unitsCell(it)}</td><td>${assetsCell(it)}</td><td class="wrap">${itemDetail(it)}</td></tr>`).join('')}</tbody>
+          <tfoot><tr><td></td><td>รวม</td><td class="n">${unitsCell({ units: r.units })}</td><td></td><td></td></tr></tfoot></table></div>`
+          : '<p class="muted">ห้องนี้ยังไม่มีข้อมูลครุภัณฑ์ในชีต</p>'}
+        ${Object.keys(r.info).length ? `<h3>ข้อมูลประกอบของห้อง</h3><dl class="facts">${Object.entries(r.info).map(([k, v]) => `<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
+        ${missing.length ? `<h3>รายการที่ห้องนี้ไม่มี</h3><div class="missing">${missing.map(n => `<span>${esc(n)}</span>`).join('')}</div>` : ''}
+        <details class="more"><summary>ข้อมูลต้นฉบับจากชีต${r.records.length > 1 ? ` (${r.records.length} แถว)` : ''}</summary>
+          ${r.records.map(rec => `<div class="kv" style="margin-top:10px">${d.headers.map(h => `<div>${esc(h)}</div><div>${esc(rec[h]) || '<span class="muted">–</span>'}</div>`).join('')}</div>`).join('')}
+        </details>`
+    };
+  },
+  equip(name) {
+    const d = state.data, s = d.itemStats.find(x => x.name === name);
+    const has = d.rooms.filter(r => r.items.some(it => it.name === name)).sort((a, b) => thSort(a.building, b.building) || thSort(a.name, b.name));
+    const without = d.rooms.filter(r => !has.includes(r)).sort((a, b) => thSort(a.name, b.name));
+    return {
+      title: name,
+      sub: tags([[`รวม ${fmt(s.units)} เครื่อง`, 'gold'], [`อยู่ใน ${fmt(s.rooms)} ห้อง`], [`เลขครุภัณฑ์ ${fmt(s.assets)} รายการ`], [`ไม่มีใน ${fmt(without.length)} ห้อง`]]),
+      body: `${registerTable(registerRows(has, name), { hideItem: true, export: 'ครุภัณฑ์ ' + name, h: '58vh' })}
+        ${without.length ? `<details class="more"><summary>ห้องที่ไม่มี ${esc(name)} (${fmt(without.length)} ห้อง)</summary><div class="missing" style="margin-top:10px">${without.map(r => `<span>${esc(r.name)} ${esc(r.building)}</span>`).join('')}</div></details>` : ''}`
+    };
+  },
+  building(b) {
+    const rs = state.data.rooms.filter(r => r.building === b).sort((x, y) => thSort(x.name, y.name));
+    return { title: 'อาคาร ' + b, sub: tags([[`${fmt(rs.length)} ห้อง`, 'gold'], [`อุปกรณ์ ${fmt(rs.reduce((a, r) => a + r.units, 0))} เครื่อง`]]), body: matrix(rs) };
+  },
+  all() {
+    const d = state.data, rs = [...d.rooms].sort((x, y) => thSort(x.building, y.building) || thSort(x.name, y.name));
+    return { title: 'ตารางครุภัณฑ์ทุกห้อง', sub: tags([[`${fmt(rs.length)} ห้อง`, 'gold'], [`${fmt(d.buildings.length)} อาคาร`], [`${fmt(d.itemStats.length)} ประเภทครุภัณฑ์`]]), body: matrix(rs) };
+  },
+  register() {
+    const d = state.data, rs = [...d.rooms].sort((x, y) => thSort(x.building, y.building) || thSort(x.name, y.name));
+    const list = registerRows(rs);
+    return { title: 'ทะเบียนครุภัณฑ์', sub: tags([[`อุปกรณ์ ${fmt(list.reduce((a, x) => a + x.qty, 0))} เครื่อง`, 'gold'], [`${fmt(list.length)} แถว`], [`มีเลขครุภัณฑ์ ${fmt(list.filter(x => x.asset).length)}`], [`ไม่ระบุเลข ${fmt(list.filter(x => !x.asset).length)}`]]),
+             body: registerTable(list, { export: 'ทะเบียนครุภัณฑ์', h: '72vh' }) };
+  },
+  items() {
+    const d = state.data;
+    return { title: 'จำนวนอุปกรณ์แต่ละประเภท', sub: tags([[`รวม ${fmt(d.itemStats.reduce((a, s) => a + s.units, 0))} เครื่อง`, 'gold'], [`${fmt(d.itemStats.length)} ประเภท`]]),
+      body: `<div class="table-wrap"><table class="sortable"><thead><tr><th>ประเภทอุปกรณ์</th><th class="n">จำนวนรวม (เครื่อง)</th><th class="n">อยู่ในกี่ห้อง</th><th class="n">มีเลขครุภัณฑ์</th>${d.buildings.map(b => `<th class="n">${esc(b)}</th>`).join('')}</tr></thead>
+        <tbody>${d.itemStats.map(s => `<tr class="clickable" data-equip="${esc(s.name)}"><td><b>${esc(s.name)}</b></td><td class="n"><b>${fmt(s.units)}</b></td><td class="n">${fmt(s.rooms)}</td><td class="n">${fmt(s.assets)}</td>${d.buildings.map(b => `<td class="n">${fmt(d.rooms.filter(r => r.building === b).reduce((a, r) => { const it = r.items.find(x => x.name === s.name); return a + (it ? it.units : 0); }, 0))}</td>`).join('')}</tr>`).join('')}</tbody>
+        <tfoot><tr><td>รวม</td><td class="n">${fmt(d.itemStats.reduce((a, s) => a + s.units, 0))}</td><td></td><td class="n">${fmt(d.itemStats.reduce((a, s) => a + s.assets, 0))}</td>${d.buildings.map(b => `<td class="n">${fmt(d.rooms.filter(r => r.building === b).reduce((a, r) => a + r.units, 0))}</td>`).join('')}</tr></tfoot></table></div>
+        <p class="muted" style="font-size:13px">ช่องอาคารแสดงจำนวนเครื่องในอาคารนั้น</p>` };
+  },
+  buildings() {
+    const d = state.data;
+    return { title: 'อาคารทั้งหมด', sub: tags([[`${fmt(d.buildings.length)} อาคาร`, 'gold']]),
+      body: `<div class="table-wrap"><table class="sortable"><thead><tr><th>อาคาร</th><th class="n">จำนวนห้อง</th><th class="n">อุปกรณ์ (เครื่อง)</th><th class="n">เลขครุภัณฑ์</th><th class="n">ห้องที่ยังไม่มีข้อมูล</th></tr></thead>
+        <tbody>${d.buildings.map(b => { const rs = d.rooms.filter(r => r.building === b); return `<tr class="clickable" data-building="${esc(b)}"><td><b>${esc(b)}</b></td><td class="n">${fmt(rs.length)}</td><td class="n">${fmt(rs.reduce((a, r) => a + r.units, 0))}</td><td class="n">${fmt(rs.reduce((a, r) => a + r.assetCount, 0))}</td><td class="n">${fmt(rs.filter(r => !r.items.length).length)}</td></tr>`; }).join('')}</tbody></table></div>` };
+  },
+  updated() {
+    const d = state.data, rs = [...d.rooms].sort((a, b) => (b.updated || 0) - (a.updated || 0) || thSort(a.name, b.name));
+    return { title: 'วันที่ปรับปรุงข้อมูลแต่ละห้อง', sub: tags([[d.latest ? 'ล่าสุด ' + showDate(d.latest.updated) : 'ยังไม่มีวันที่', 'gold']]),
+      body: `${tools()}<div class="table-wrap"><table class="sortable"><thead><tr><th>ห้อง</th><th>อาคาร</th><th>ปรับปรุงล่าสุด</th><th class="n">รายการครุภัณฑ์</th></tr></thead>
+        <tbody>${rs.map(r => `<tr class="clickable" data-room="${esc(r.key)}"><td><b>${esc(r.name)}</b></td><td>${esc(r.building)}</td><td data-sort="${r.updated ? r.updated.getTime() : 0}">${esc(showDate(r.updated, r.updatedRaw)) || '<span class="muted">ไม่ระบุ</span>'}</td><td class="n">${fmt(r.items.length)}</td></tr>`).join('')}</tbody></table></div>` };
+  },
+};
+
+/* เรียง / กรอง / ดาวน์โหลด */
+function bindTables() {
+  const body = $('#sheetBody');
+  body.querySelectorAll('table.sortable th').forEach((th, i) => th.addEventListener('click', () => {
+    const tb = th.closest('table').tBodies[0], dir = th.dataset.dir === 'asc' ? 'desc' : 'asc';
+    th.closest('tr').querySelectorAll('th').forEach(x => { delete x.dataset.dir; x.removeAttribute('aria-sort'); });
+    th.dataset.dir = dir; th.setAttribute('aria-sort', dir === 'asc' ? 'ascending' : 'descending');
+    const val = tr => { const c = tr.cells[i]; if (!c) return ''; if (c.dataset.sort) return +c.dataset.sort; const t = c.textContent.trim(); return /^[\d,]+$/.test(t) ? +t.replace(/,/g, '') : t; };
+    [...tb.rows].sort((a, b) => { const x = val(a), y = val(b); const c = typeof x === 'number' && typeof y === 'number' ? x - y : thSort(x, y); return dir === 'asc' ? c : -c; }).forEach(r => tb.appendChild(r));
+  }));
+  body.querySelectorAll('.tfilter').forEach(inp => inp.addEventListener('input', () => {
+    const q = inp.value.toLowerCase(), tb = body.querySelector('table tbody');
+    [...tb.rows].forEach(r => r.hidden = !!q && !r.textContent.toLowerCase().includes(q));
+  }));
+  body.querySelectorAll('[data-export]').forEach(btn => btn.addEventListener('click', e => {
+    e.stopPropagation();
+    const table = body.querySelector('table');
+    const rows = [...table.querySelectorAll('thead tr, tbody tr:not([hidden])')].map(tr => [...tr.cells].map(c => '"' + c.innerText.replace(/\s*\n\s*/g, ' ').trim().replace(/"/g, '""') + '"').join(','));
+    const blob = new Blob(['\uFEFF' + rows.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = btn.dataset.export + '.csv';
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }));
+}
+
+document.addEventListener('click', e => {
+  if (!state.data || e.target.closest('[data-export]')) return;
+  const el = e.target.closest('[data-open],[data-room],[data-equip],[data-building]');
+  if (!el) return;
+  if (el.dataset.room) openSheet({ kind: 'room', val: el.dataset.room });
+  else if (el.dataset.equip) openSheet({ kind: 'equip', val: el.dataset.equip });
+  else if (el.dataset.building) openSheet({ kind: 'building', val: el.dataset.building });
+  else openSheet({ kind: el.dataset.open, val: el.dataset.val });
+});
+
+/* ---------- ธีม ---------- */
+const THEMES = ['light', 'dark', 'auto'];
+const THEME_UI = {
+  auto:  ['ธีมอัตโนมัติ', '<circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>'],
+  light: ['ธีมสว่าง', '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'],
+  dark:  ['ธีมมืด', '<path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/>'],
+};
+const currentTheme = () => document.documentElement.getAttribute('data-theme') || 'auto';
+function applyTheme(t) {
+  if (t === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', t);
+  try { localStorage.setItem('dwms-theme', t); } catch (e) {}
+  $('#themeLabel').textContent = THEME_UI[t][0]; $('#themeIcon').innerHTML = THEME_UI[t][1];
+  $('#btnTheme').title = THEME_UI[t][0] + ' (คลิกเพื่อสลับ)';
+}
+$('#btnTheme').onclick = () => applyTheme(THEMES[(THEMES.indexOf(currentTheme()) + 1) % 3]);
+applyTheme(currentTheme());
+$('#btnFull').onclick = () => { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen?.().catch(() => {}); };
+
+function setStatus(text, kind) { $('#status').className = 'status' + (kind ? ' is-' + kind : ''); $('#statusText').textContent = text; }
+
+/* ---------- ข้อมูลตัวอย่าง (ใช้เมื่อเปิดชีตไม่ได้เท่านั้น) ---------- */
+function demoGrid() {
+  const H = ['ห้อง', 'อาคาร', 'โปรเจคเตอร์', 'กระดานไวท์บอร์ดกระจกนิรภัย', 'ขนาดหน้าจอ', 'SmartTV', 'InteractiveBoard', 'ไมค์ไร้สาย', 'วันที่ให้บริการ'];
+  const rows = [H];
+  const n = (a, b) => `7430-00${a}-${String(b).padStart(4, '0')}/67`;
+  let k = 1;
+  [['EN1-105', 'EN1', 120], ['EN1-109', 'EN1', 150], ['EN1-113', 'EN1', 120], ['EN1-201', 'EN1', 150], ['EN2-301', 'EN2', 120], ['EN4-102', 'EN4', 150], ['เชื่อม', 'EN6', ''], ['เครื่องกล', 'EN7', '']]
+    .forEach(([r, b, size], i) => rows.push([r, b, size ? n(1, k++) : '', i % 3 === 0 ? n(5, k++) : '', size, i % 2 ? n(2, k++) : '', i === 5 ? n(3, k++) : '', i % 2 === 0 ? 'มี' : '-', `${10 + i}/11/2568`]));
+  return rows;
+}
+
+function showError(err) {
+  const url = `https://docs.google.com/spreadsheets/d/${CONFIG.sheetId}/edit#gid=${CONFIG.gid}`;
+  $('#app').innerHTML = `<div class="notice" role="alert">
+    <h2>เปิดข้อมูลจาก Google Sheets ไม่ได้</h2>
+    <p>ระบบดึงข้อมูลไม่สำเร็จ (${esc(err.message)}) ตรวจสอบว่าชีตแชร์แบบ <b>ทุกคนที่มีลิงก์</b> บทบาท <b>ผู้มีสิทธิ์อ่าน</b> แล้วกดโหลดข้อมูลอีกครั้ง</p>
+    <div class="actions">
+      <button class="btn primary" id="retry">โหลดข้อมูลอีกครั้ง</button>
+      <button class="btn" id="demo">ดูหน้าตาด้วยข้อมูลตัวอย่าง</button>
+      <a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="${url}" target="_blank" rel="noopener">เปิด Google Sheets</a>
+    </div></div>`;
+  $('#retry').onclick = () => load();
+  $('#demo').onclick = () => { state.source = 'demo'; const t = gridToRows(demoGrid()); state.data = buildModel(t.headers, t.rows); render(); setStatus('ข้อมูลตัวอย่าง ไม่ใช่ข้อมูลจริง', 'demo'); };
+}
+
+/* ---------- โหลด + รีเฟรชอัตโนมัติ ---------- */
+let busy = false;
+async function load(silent) {
+  if (busy) return; busy = true;
+  if (!silent) setStatus('กำลังโหลดข้อมูล');
+  try {
+    const t = gridToRows(await loadGrid());
+    const wasOpen = sheet.open ? state.stack[state.stack.length - 1] : null;
+    state.source = 'live';
+    state.data = buildModel(t.headers, t.rows);
+    render();
+    if (wasOpen) { try { openSheet(wasOpen, false); } catch (e) { sheet.close(); } }
+    const now = new Date();
+    setStatus('อัปเดต ' + now.toLocaleTimeString('th-TH', { hour: '2-digit', minute: '2-digit' }) + ' น.');
+    $('#foot').textContent = `ข้อมูลจาก Google Sheets โหลดล่าสุด ${now.toLocaleString('th-TH', { dateStyle: 'long', timeStyle: 'short' })} น. ระบบโหลดใหม่ทุก ${CONFIG.refreshMinutes} นาที`;
+    console.info('[room.html] ช่องทาง:', state.channel, 'บทบาทคอลัมน์:', state.data.map);
+  } catch (err) {
+    if (!state.data || state.source === 'demo') { setStatus('เชื่อมต่อชีตไม่ได้', 'error'); if (!state.data) showError(err); }
+    else setStatus('ใช้ข้อมูลล่าสุดที่โหลดไว้ (เชื่อมต่อไม่ได้)', 'error');
+    console.error(err);
+  } finally { busy = false; }
+}
+$('#btnRefresh').onclick = () => load();
+load();
+setInterval(() => { if (state.source === 'live' || !state.data) load(true); }, CONFIG.refreshMinutes * 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && state.source === 'live') load(true); });
+</script>
+</body>
+</html>
